@@ -16,9 +16,7 @@ class TQDMCloneProgress(RemoteProgress):
         self.progress = None
 
     def update(self, op_code, cur_count, max_count=None, message=''):
-        if not self.progress:
-            self.progress = tqdm(total=max_count)
-        self.progress.update(n=cur_count)
+        pass
 
 
 def walklevel(some_dir, level=1):
@@ -36,10 +34,5 @@ def memoize(function):
     memo = {}
 
     def wrapper(*args):
-        if args in memo:
-            return memo[args]
-        else:
-            rv = function(*args)
-            memo[args] = rv
-            return rv
+        pass
     return wrapper
